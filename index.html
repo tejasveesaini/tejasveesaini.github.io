@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PA mobile — Personal Assistant App</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { margin-top: 28px; font-size: 1.25rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav {
+      margin-bottom: 24px;
+      display: flex;
+      gap: 20px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="./">PA mobile</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+    <main class="card">
+      <h1>PA mobile</h1>
+      <p>
+        <strong>PA mobile</strong> is a personal assistant mobile application designed to help you organize daily life with privacy-first, local-first workflows.
+      </p>
+
+      <h2>Core Features</h2>
+      <ul>
+        <li><strong>Voice Memos:</strong> Record quick voice notes and manage audio memos directly on your device.</li>
+        <li><strong>Local Schedule:</strong> Plan daily tasks, time blocks, and appointments stored locally on your device.</li>
+        <li><strong>Goals &amp; Reminders:</strong> Track personal goals, habits, and scheduled task reminders.</li>
+        <li><strong>Optional Google Integration:</strong> Connect your Google account optionally to sync schedule events with Google Calendar, access Learn Life audio folders or personal backups in Google Drive, and sync user-configured feedback to Google Sheets.</li>
+      </ul>
+
+      <h2>Privacy &amp; Support</h2>
+      <p>
+        Your data stays under your control—stored locally on your device and, if you choose to connect Google services, directly inside your own Google account. Read our full <a href="./privacy.html">Privacy Policy</a> for details on data handling and permissions.
+      </p>
+      <p>
+        Contact: <a href="mailto:tejasveesaini@gmail.com">tejasveesaini@gmail.com</a>
+      </p>
+
+      <footer>
+        <a href="./privacy.html">Privacy Policy</a> · Contact: <a href="mailto:tejasveesaini@gmail.com">tejasveesaini@gmail.com</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
